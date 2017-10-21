@@ -19,12 +19,12 @@ Note: As with lua subroutines are only recognised once the line where they are d
 
 "if <STATEMENT 1> <OPERATOR> <STATEMENT 2>;" -- Compares the two statements with the operator in <OPERATOR> this uses the default java operators:
 
-== - equivilent
-!= - not equivilent
->= - greater than or equal to
-<= - less than or equal to
-<  - less than
->  - greater than
+"==" - equivilent
+"!=" - not equivilent
+">=" - greater than or equal to
+"<=" - less than or equal to
+"<"  - less than
+">"  - greater than
 
 Statements can be defined as follows:
 <IDENTIFIER or NUMBER> 
